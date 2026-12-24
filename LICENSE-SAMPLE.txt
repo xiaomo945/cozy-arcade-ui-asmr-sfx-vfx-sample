@@ -1,0 +1,13 @@
+Commercial Royalty-Free Sample License (v1.0)
+
+You are permitted to:
+- Use the included sample assets (SVG, PNG, WAV) in unlimited personal and commercial games, prototypes, and trailers (Steam, itch.io, mobile, web).
+- Modify, recolor, slice, and pitch-shift the sample files for your projects.
+- Attribution is optional.
+
+You may NOT:
+- Resell, sublicense, or redistribute the unmodified raw sample files (or full paid pack) as a competing asset pack, template library, or stock bundle.
+- Claim original authorship of the unmodified pack.
+
+Support: support@tryouraitools.com
+Full 124-Asset Commercial Bundle: https://tryouraitools.com/kit/?product=dk20&utm_source=github&utm_medium=license&utm_campaign=exp007
