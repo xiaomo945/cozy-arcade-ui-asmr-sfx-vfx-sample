@@ -7,8 +7,8 @@ Test the 6 included sample assets in your engine (`samples/`), then browse all *
 
 ---
 
-## Pack 01: Minimalist Tactile Arcade UI Kit (48 SVG + 48 `@2x` PNG) — `DK19` & `DK20`
-**Buttons (12 — 6 colorways x Normal/Pressed):**
+## Pack 01: Minimalist Tactile Arcade UI Kit (48 SVG + 48 `@2x` PNG) - `DK19` & `DK20`
+**Buttons (12 - 6 colorways x Normal/Pressed):**
 `btn_play_emerald_{normal,pressed}`, `btn_primary_cyan_{normal,pressed}`, `btn_reward_gold_{normal,pressed}`, `btn_danger_coral_{normal,pressed}`, `btn_magic_violet_{normal,pressed}`, `btn_slate_neutral_{normal,pressed}`
 
 **HUD Icons (12):**
@@ -25,7 +25,7 @@ Test the 6 included sample assets in your engine (`samples/`), then browse all *
 
 ---
 
-## Pack 02: Cozy Bubble, Liquid & Mechanical Screw ASMR SFX (40 WAV + `SFX_CATALOG.csv`) — `DK20`
+## Pack 02: Cozy Bubble, Liquid & Mechanical Screw ASMR SFX (40 WAV + `SFX_CATALOG.csv`) - `DK20`
 **Bubble & Liquid (10):**
 `bubble_pop_soft_01..04.wav`, `bubble_pop_combo_01..02.wav`, `liquid_pour_short.wav`, `liquid_fizz_sparkle.wav`, `glass_clink_01..02.wav`
 
@@ -40,7 +40,7 @@ Test the 6 included sample assets in your engine (`samples/`), then browse all *
 
 ---
 
-## Pack 03: 2D Arcade & Cozy Particle VFX (32 Transparent `256x256` PNG + 4 `1024x1024` 4x4 Sheets) — `DK20`
+## Pack 03: 2D Arcade & Cozy Particle VFX (32 Transparent `256x256` PNG + 4 `1024x1024` 4x4 Sheets) - `DK20`
 **Transparent Particle PNGs (32):**
 `vfx_bolt_spin_blur`, `vfx_bubble_burst_ring`, `vfx_bubble_glossy`, `vfx_bubble_pink`, `vfx_coin_glint`, `vfx_confetti_coral`, `vfx_confetti_cyan`, `vfx_confetti_gold`, `vfx_dust_cloud`, `vfx_fizz_dots`, `vfx_foam_puff`, `vfx_glass_shard_a`, `vfx_glass_shard_b`, `vfx_glow_coral`, `vfx_glow_cyan`, `vfx_glow_emerald`, `vfx_glow_gold`, `vfx_halo_ring_cyan`, `vfx_heart_pop`, `vfx_impact_flash`, `vfx_juice_drop_amber`, `vfx_leaf_petal`, `vfx_magic_swirl`, `vfx_orb_violet`, `vfx_shockwave_white`, `vfx_spark_streak`, `vfx_sparkle_4pt`, `vfx_splash_crown`, `vfx_star_gold`, `vfx_starburst_8pt`, `vfx_water_drop`, `vfx_wood_splinter`
 
