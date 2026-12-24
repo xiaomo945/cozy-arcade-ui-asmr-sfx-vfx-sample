@@ -1,0 +1,36 @@
+========================================================================
+UPGRADE TO THE FULL 124-ASSET COMMERCIAL PACK (EXP-007)
+Unity | Godot | Phaser | GameMaker | Construct | HTML5 Ready
+========================================================================
+
+Liked the 6 free sample files? Unlock the rest of the matching UI states,
+40 ASMR WAV sound effects, and 36 2D particle VFX textures/spritesheets
+in under 60 seconds with instant Ed25519-signed ZIP download:
+
+[1] DK19 - Indie Game UI Starter Kit ($9.00 One-Time)
+    48 editable SVGs + 48 transparent @2x PNGs (all buttons, icons,
+    bars, modals, ribbons, inventory slots, toggles & badges)
+    Direct Checkout:
+    https://www.creem.io/product/prod_1QjaxOO0RjSF7DgWIriTTi
+    Hub Page:
+    https://tryouraitools.com/kit/?product=dk19&utm_source=sample_zip&utm_medium=upgrade_txt&utm_campaign=exp007
+
+[2] DK20 - Complete 3-Pack All-in-One Bundle ($19.00 One-Time, Save $8)
+    ALL 124 original commercial assets:
+    - Pack 01: 48 UI SVGs + 48 @2x PNGs
+    - Pack 02: 40 WAV ASMR SFX (44.1kHz 16-bit PCM) + SFX_CATALOG.csv
+    - Pack 03: 32 Particle PNGs (256x256) + 4 animated 4x4 Spritesheets
+    Direct Checkout:
+    https://www.creem.io/product/prod_5xr3e8OiVrksZktAgMoc3r
+    Hub Page:
+    https://tryouraitools.com/kit/?product=dk20&utm_source=sample_zip&utm_medium=upgrade_txt&utm_campaign=exp007
+
+------------------------------------------------------------------------
+COMMERCIAL ROYALTY-FREE EULA (WORRY-FREE)
+- Commercial & personal games allowed (Steam, itch.io, mobile, web)
+- Edit, recolor, slice & pitch-shift freely; no attribution required
+- Do not resell or redistribute unmodified raw files as a competing pack
+- 14-day refund guarantee via support@tryouraitools.com
+------------------------------------------------------------------------
+See CATALOG_124_ASSETS.md and catalog-previews/ inside this ZIP for
+the complete asset index and visual showcase sheets.
