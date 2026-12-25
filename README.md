@@ -27,7 +27,7 @@ Download the sample archive from the **[v1.0.0 Release](https://github.com/xiaom
 | **UI Starter Kit (`DK19`)** | **48 editable SVG + 48 transparent `@2x` PNG** (buttons, icons, bars, modals, grid slots, badges) | **`$9.00`** | [Buy DK19 ($9)](https://www.creem.io/product/prod_1QjaxOO0RjSF7DgWIriTTi) | [View DK19](https://tryouraitools.com/kit/?product=dk19&utm_source=github&utm_medium=free_sample&utm_campaign=exp007) |
 | **Complete 3-Pack Bundle (`DK20`)** | **All 124 original assets**: 48 UI SVG/PNG + 40 WAV ASMR SFX + 32 Particle PNGs + 4 animated `1024x1024` 4x4 spritesheets (Save `$8` vs `$27`) | **`$19.00`** | [Buy DK20 ($19)](https://www.creem.io/product/prod_5xr3e8OiVrksZktAgMoc3r) | [View DK20](https://tryouraitools.com/kit/?product=dk20&utm_source=github&utm_medium=free_sample&utm_campaign=exp007) |
 
-*Instant Ed25519-signed ZIP download after checkout via Creem.*
+*Instant Ed25519-signed ZIP download after checkout via Creem, or buy all 4 tiers on **[Gumroad](https://9062378722276.gumroad.com/l/cozy-arcade-ui-asmr-sfx-vfx-pack)**.*
 
 ## Gallery
 ![UI Kit](previews/preview-01-ui-kit.png)
